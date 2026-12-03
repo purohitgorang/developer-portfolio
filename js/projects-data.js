@@ -63,6 +63,8 @@ const OPERATOR_PROFILE = {
         "Cryptography (HMAC-SHA256)",
         "Network Security",
         "TCP/IP & OSI Model",
+        "OWASP Top 10 & RBAC",
+        "Cloud & Container Security",
         "Linux (Kali, Ubuntu)",
         "Redis",
         "SQLite (WAL Mode)"
@@ -521,7 +523,7 @@ const UNDER_DEVELOPMENT_PROJECTS = [
       "Dual Execution Surfaces: FastAPI web dashboard UI (Port 8013) plus standalone CLI supporting live URL targets, local repo paths, and AWS config dumps.",
       "Reporting & Verification: Exports executive HTML and machine-readable JSON audit reports, backed by pytest unit coverage across cloud, secret, web, and scoring modules."
     ],
-    gitLink: null,
+    gitLink: "https://github.com/purohitgorang/edith-security",
     diagramSvg: `
       <svg viewBox="0 0 760 220" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg">
         <defs>
