@@ -6,10 +6,10 @@
 
 const OPERATOR_PROFILE = {
   name: "Gorang Purohit",
-  title: "Software Engineer",
-  tagline: "Building AI-driven security systems, edge computer vision, and high-performance distributed systems.",
+  title: "CSE Student (Cybersecurity)",
+  tagline: "Building AI-driven security systems, edge computer vision, and practical backend software.",
   bio: "Computer Science Engineering student specializing in Cybersecurity (CGPA: 8.92 / 10.0, Graduating 2027) with a strong foundation in edge computer vision, high-performance distributed systems, and technical leadership. Proven ability to take engineering systems from user requirements to production deployment—achieving 14.8ms CUDA inference on tactical vision pipelines, ~35ms edge biometric verification, and zero raw image retention architectures. Experienced leader as Event Lead at Google Developer Groups (GDG) on Campus, coordinating hackathons for 80+ engineering teams, delivering architectural mentorship, and managing a community of 1,600+ developers.",
-  location: "Ahmedabad, Gujarat, India • Available for Software Engineering, AI & Security Roles",
+  location: "Ahmedabad, Gujarat, India • Open to Cybersecurity, Software & AI Roles",
   hobbies: [
     { label: "Distance Running", icon: "🏃", tag: "2-Time Half Marathon Finisher" },
     { label: "Road Cycling", icon: "🚴", tag: "Pacing & Focus" },
@@ -75,7 +75,7 @@ const OPERATOR_PROFILE = {
       tag: "Edge & DevOps",
       color: "var(--pastel-purple)",
       skills: [
-        "Cloudflare Workers & Pages",
+        "Edge Serverless & Static CDN",
         "Docker",
         "WebSockets (Live Telemetry)",
         "Git & GitHub",
@@ -88,7 +88,7 @@ const OPERATOR_PROFILE = {
     "Python (FastAPI, Flask)", "PyTorch (CUDA)", "YOLOv8", "OpenCV", "ONNX Runtime", 
     "Biometric Liveness Verification", "React 19", "TypeScript", "JavaScript", "C++", 
     "System Design", "Cryptography (HMAC-SHA256)", "Network Security", "TCP/IP & OSI Model", 
-    "Linux (Kali, Ubuntu)", "Cloudflare Workers & Pages", "Docker", "SQLite (WAL)", "Redis", 
+    "Linux (Kali, Ubuntu)", "Edge Serverless & CDN", "Docker", "SQLite (WAL)", "Redis", 
     "WebSockets", "Git & GitHub", "Agile / Scrum"
   ]
 };
@@ -187,17 +187,17 @@ const PROJECTS_DATA = [
     category: "Distributed Web & Systems",
     summary: "Live enterprise staffing platform built for Bluestar Employment Solutions across Healthcare, Hospitality, FMCG, and Aviation. Replaces slow, maintenance-heavy CMS setups so HR coordinators can publish jobs directly without database or server overhead.",
     image: "images/bluestar-employment.png",
-    tags: ["Cloudflare Pages", "Cloudflare Workers", "Jamstack", "Google Apps Script", "Zero OpEx"],
+    tags: ["Edge CDN", "Edge Serverless", "Jamstack", "Google Apps Script", "Zero OpEx"],
     highlights: [
       "Live Client Portal: Serving commercial recruitment operations at bluestaremployment.com across Healthcare, Hospitality, FMCG, and Aviation.",
       "Zero-Code HR Operations: Headless Google Sheets & Apps Script workflow lets recruiters post, update, and close vacancies without developer help.",
-      "Fast Edge Delivery: Served via Cloudflare Pages and Workers to load reliably on mobile networks without database maintenance or recurring server fees.",
+      "Fast Edge Delivery: Served via static Edge CDN to load reliably on mobile networks without database maintenance or recurring server fees.",
       "Streamlined Mobile Applications: Refined candidate intake flows with recruiters to cut drop-offs and route applications straight to coordinators."
     ],
     problemStatement: "Bluestar Employment Solutions needed a high-performance web platform to showcase vetted talent and live job openings. Traditional dynamic CMS platforms (such as WordPress) introduce ongoing hosting maintenance costs, slow mobile load times, and constant security vulnerabilities like SQL injection and plugin CVEs.",
-    solution: "Architected and deployed a hardened Jamstack web platform on Cloudflare Pages and Cloudflare Workers. Integrated a headless Google Sheets database pipeline via Google Apps Script that serves sanitized data feeds directly to lightweight client browsers, delivering high reliability with zero database attack surface and $0 recurring server OpEx.",
+    solution: "Architected and deployed a hardened Jamstack web platform on global Edge CDN and serverless edge functions. Integrated a headless Google Sheets database pipeline via Google Apps Script that serves sanitized data feeds directly to lightweight client browsers, delivering high reliability with zero database attack surface and $0 recurring server OpEx.",
     systemDesignSpecs: [
-      "Edge Caching & Distribution: Global edge routing and caching via Cloudflare Pages and Cloudflare Workers, decreasing page load latency by 45%.",
+      "Edge Caching & Distribution: Global edge routing and static asset caching, decreasing page load latency by 45%.",
       "High-Capacity Vacancy Routing: Dynamic listing and routing framework supporting 500+ concurrent job postings via Google Apps Script JSON feeds.",
       "Conversion & UX Iteration: Streamlined mobile candidate application flow, increasing completed mobile submissions by 25%.",
       "Zero Recurring OpEx: Hardened Jamstack architecture operating with $0 recurring server hosting or database maintenance fees."
@@ -234,9 +234,9 @@ const PROJECTS_DATA = [
         <line x1="350" y1="107" x2="395" y2="107" stroke="#000" stroke-width="2" marker-end="url(#arr5)"/>
         <text x="372" y="100" font-family="monospace" font-size="8" text-anchor="middle" fill="#64748B">Deploy</text>
 
-        <!-- 3. Cloudflare Pages & Workers -->
+        <!-- 3. Edge CDN & Serverless -->
         <rect x="400" y="60" width="160" height="95" rx="4" fill="#0F172A" stroke="#000000" stroke-width="2"/>
-        <text x="480" y="88" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#F8FAFC">Cloudflare Pages &amp; Workers</text>
+        <text x="480" y="88" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#F8FAFC">Edge CDN &amp; Serverless</text>
         <text x="480" y="106" font-family="monospace" font-size="9" text-anchor="middle" fill="#38BDF8">Edge Serverless Compute</text>
         <text x="480" y="122" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#94A3B8">-45% Load Latency</text>
         <text x="480" y="140" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#10B981">$0 Server OpEx</text>
