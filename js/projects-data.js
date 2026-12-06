@@ -507,7 +507,7 @@ const UNDER_DEVELOPMENT_PROJECTS = [
     classificationClass: "badge-wip",
     category: "Cloud Security & Infrastructure Auditing",
     summary: "Autonomous multi-domain security auditing platform built to eliminate DevSecOps tool sprawl. Scans cloud configurations, exposed secrets, live web perimeters, and container definitions through one unified web dashboard and CLI.",
-    image: "images/edith-logo.png",
+    image: "images/edith-console-black.png?v=4.1",
     tags: ["Cybersecurity", "Python", "FastAPI", "AWS / Boto3", "Docker Hardening", "In Progress"],
     highlights: [
       "Unified Multi-Domain Scanner: Consolidates cloud posture, web perimeter headers, codebase secrets, and container hardening checks into one local platform.",
