@@ -44,7 +44,8 @@ document.addEventListener('DOMContentLoaded', () => {
     '02': 'tint-mint',
     '03': 'tint-sky',
     '05': 'tint-amber',
-    '06': 'tint-obsidian'
+    '06': 'tint-obsidian',
+    '07': 'tint-sky'
   };
 
   const tagColorClasses = ['tag-yellow', 'tag-purple', 'tag-pink', 'tag-green', 'tag-blue'];
