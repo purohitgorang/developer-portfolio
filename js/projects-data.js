@@ -266,7 +266,7 @@ const PROJECTS_DATA = [
     classificationClass: "badge-defense",
     category: "Perimeter Defense & Computer Vision",
     summary: "Offline airspace security tool built to detect unauthorized low-altitude drones in real time. Designed for sensitive perimeters where conventional radar misses small multi-rotors and cloud video APIs cannot be trusted or reached.",
-    image: "images/drone-hawk-x-glass.png?v=3.0",
+    image: "images/drone-hawk-x-black.png?v=4.0",
     tags: ["Perimeter Defense", "Edge Vision", "Air-Gapped", "FastAPI", "React 19", "PyTorch"],
     highlights: [
       "Low-Altitude Threat Detection: Spots incoming drones and FPV quadcopters in live optical feeds while filtering out birds and background aircraft.",
@@ -275,7 +275,7 @@ const PROJECTS_DATA = [
       "Local Incident Logging: Records detection alerts and timestamps locally for offline audit and operator review."
     ],
     problemStatement: "Securing airspaces against unauthorized commercial drone incursions requires instant, reliable detection. Traditional radar systems struggle with low-altitude micro-drones, while cloud-based computer vision APIs introduce high latency, require constant internet connectivity that fails in field environments, and introduce critical data privacy risks in secured facilities.",
-    solution: "Architected a zero-cloud, 100% offline perimeter defense system. Video streams from optical cameras are ingested locally and processed through a drone-specialized neural network running directly on local hardware. A high-throughput FastAPI backend processes live frames and broadcasts real-time threat bounding boxes and incident telemetry to both a zero-build single-process operator UI (Port 8000) and a React 19 HUD (Port 5173).",
+    solution: "Architected a zero-cloud, 100% offline perimeter defense system. Video streams from optical cameras are ingested locally and processed through a drone-specialized neural network running directly on local hardware. A high-throughput FastAPI backend processes live frames (with a 6-second sensor stabilization warmup on camera start) and serves a minimal pure-black single-process operator UI on Port 8000 alongside a full React 19 HUD on Port 5173.",
     systemDesignSpecs: [
       "Hardware Latency: 14.8 ms (~67.5 FPS) CUDA inference on NVIDIA GTX 1650; 42.1 ms CPU fallback on Intel i7.",
       "Benchmark Validation: 100% precision across 16-sample evaluation benchmark (8 multi-rotor/FPV drone targets, 8 environmental and aviation distractors).",
