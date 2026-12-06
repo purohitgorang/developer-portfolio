@@ -574,5 +574,77 @@ const UNDER_DEVELOPMENT_PROJECTS = [
         <text x="675" y="140" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#22C55E">CI/CD JSON Export</text>
       </svg>
     `
+  },
+  {
+    id: "07",
+    slug: "vivo-jarvis",
+    displayUrl: "vivo-s1-jarvis",
+    title: "JARVIS — Personal Offline AI Running on a Spare Phone (Vivo S1)",
+    shortTitle: "Vivo S1 JARVIS",
+    inDevelopment: true,
+    classification: "Under Development — Offline Phone AI & Helper",
+    classificationIcon: "📱",
+    classificationClass: "badge-wip",
+    category: "Edge AI & Personal Automation",
+    summary: "Turned an old spare smartphone (Vivo S1) into a private, 100% offline AI assistant. Chat with it from your laptop over Wi-Fi or USB, ask it to run small tasks, or scan logs and scripts without sending data to the internet.",
+    image: "images/vivo-jarvis-ui.png?v=2.0",
+    tags: ["Offline AI", "Spare Phone Server", "Termux", "Qwen 2.5", "Python", "In Progress"],
+    highlights: [
+      "100% Offline & Private: Runs completely on the spare phone—no internet needed, no API cost, and private files stay on your own device.",
+      "Tuned for Phone Hardware: Tested different speed settings so small Qwen models run smoothly on 6 GB RAM (~6 to 13 tokens per second).",
+      "Simple Control Panel: A browser page lets you turn the AI on or off to save battery, switch models, and watch live phone memory and storage.",
+      "Log Checker & Phone Helper: Can save notes, check free space, run small Python checks, or scan logs and scripts for errors and risky lines."
+    ],
+    problemStatement: "Online AI tools require internet access and send your private notes, logs, or scripts to outside servers. Meanwhile, old smartphones sitting unused in drawers already have plenty of power to run helpful local tools at home.",
+    solution: "Built a lightweight AI setup inside Termux on a standard (non-rooted) Vivo S1 phone. It runs local Qwen AI models with llama.cpp, adds a friendly web dashboard so you can turn it on/off or pick roles easily, and combines simple Python pattern checks with AI summaries so small models don't guess wrong numbers.",
+    systemDesignSpecs: [
+      "Tuned Speed Settings: Uses 6 CPU cores for writing answers and 8 cores for reading prompts, keeping small Qwen 0.5B and 1.5B models responsive without slowing down.",
+      "Easy Control Page (dashboard.py): Runs on port 8081 so you can open it on your laptop, switch between Fast Chat or Cybersecurity Tutor roles, and power off the heavy model when idle.",
+      "Safe Phone Tools (agent.py): Lets the AI check free RAM/disk, save notes, and read or write files—safely locked inside one dedicated workspace folder.",
+      "Auto Log & Script Checker (analyzer.py): Uses Python first to pull out exact IPs, ports, and error lines, then asks Qwen to write a clear summary (and watches an inbox folder automatically)."
+    ],
+    diagramSvg: `
+      <svg viewBox="0 0 760 220" width="100%" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr7" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#000000"/>
+          </marker>
+        </defs>
+        <rect width="760" height="220" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+
+        <rect x="20" y="65" width="140" height="85" rx="4" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+        <text x="90" y="92" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Laptop Browser</text>
+        <text x="90" y="110" font-family="monospace" font-size="8.5" text-anchor="middle" fill="#64748B">USB or Home Wi-Fi</text>
+        <text x="90" y="126" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#64748B">No Internet Needed</text>
+        <text x="90" y="140" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#22C55E">100% Private</text>
+
+        <line x1="160" y1="107" x2="195" y2="107" stroke="#000" stroke-width="2" marker-end="url(#arr7)"/>
+        <text x="177" y="100" font-family="monospace" font-size="8" text-anchor="middle" fill="#64748B">Open</text>
+
+        <rect x="200" y="55" width="160" height="105" rx="4" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+        <text x="280" y="83" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Control Page (:8081)</text>
+        <text x="280" y="101" font-family="monospace" font-size="8.5" text-anchor="middle" fill="#0284C7">Turn On/Off &amp; Roles</text>
+        <text x="280" y="117" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#64748B">RAM &amp; Storage Bars</text>
+        <text x="280" y="135" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#D97706">Under Development</text>
+
+        <line x1="360" y1="107" x2="395" y2="107" stroke="#000" stroke-width="2" marker-end="url(#arr7)"/>
+        <text x="377" y="100" font-family="monospace" font-size="8" text-anchor="middle" fill="#64748B">Ask</text>
+
+        <rect x="400" y="55" width="170" height="105" rx="4" fill="#0F172A" stroke="#000000" stroke-width="2"/>
+        <text x="485" y="83" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#F8FAFC">Local AI Engine</text>
+        <text x="485" y="101" font-family="monospace" font-size="8.5" text-anchor="middle" fill="#38BDF8">Qwen 2.5 (0.5B / 1.5B)</text>
+        <text x="485" y="117" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#94A3B8">Compiled on Phone</text>
+        <text x="485" y="135" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#10B981">Runs on 6 GB RAM</text>
+
+        <line x1="570" y1="107" x2="605" y2="107" stroke="#000" stroke-width="2" marker-end="url(#arr7)"/>
+        <text x="587" y="100" font-family="monospace" font-size="8" text-anchor="middle" fill="#64748B">Run</text>
+
+        <rect x="610" y="65" width="130" height="85" rx="4" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+        <text x="675" y="92" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Tools &amp; Auto-Checks</text>
+        <text x="675" y="110" font-family="monospace" font-size="8.5" text-anchor="middle" fill="#64748B">Notes, Files, Python</text>
+        <text x="675" y="126" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#64748B">Exact IP/Port Scan</text>
+        <text x="675" y="140" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#22C55E">Saves .report.md</text>
+      </svg>
+    `
   }
 ];
