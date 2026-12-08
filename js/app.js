@@ -41,7 +41,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const tintClasses = {
     '04': 'tint-lavender',
     '01': 'tint-coral',
-    '02': 'tint-mint',
     '03': 'tint-sky',
     '05': 'tint-amber',
     '06': 'tint-obsidian',
