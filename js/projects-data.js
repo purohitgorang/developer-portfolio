@@ -8,7 +8,7 @@ const OPERATOR_PROFILE = {
   name: "Gorang Purohit",
   title: "CSE Student (Cybersecurity)",
   tagline: "Building AI-driven security systems, edge computer vision, and practical backend software.",
-  bio: "Computer Science Engineering student specializing in Cybersecurity (CGPA: 8.92/10.0, Expected June 2027) with hands-on foundations in edge computer vision, networking/security fundamentals, and practical application defense. Proven ability to deliver systems from requirements to deployment—achieving ~35.2ms CPU biometric verification, 14.8ms CUDA inference on vision pipelines, and automated security posture checks. Experienced leader as Event Lead at Google Developer Groups (GDG) on Campus (80+ teams, 1,600+ developers) and Lead Volunteer at India Blockchain Week.",
+  bio: "Computer Science Engineering student specializing in Cybersecurity (CGPA: 8.92/10.0, Expected June 2027) with hands-on foundations in edge computer vision, networking/security fundamentals, and practical application defense. Proven ability to deliver systems from requirements to deployment—achieving ~35.2ms CPU biometric verification, 14.8ms CUDA inference on vision pipelines, and automated security posture checks. Experienced leader as Event Lead at Google Developer Groups (GDG) on Campus (80+ teams, 1,600+ developers) and Institutional Forum / Volunteer Operations at India Blockchain Week.",
   location: "Ahmedabad, Gujarat, India • Open to Cybersecurity, Software & AI Roles",
   hobbies: [
     { label: "Distance Running", icon: "🏃", tag: "2-Time Half Marathon Finisher" },
