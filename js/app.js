@@ -96,6 +96,11 @@ document.addEventListener('DOMContentLoaded', () => {
             <ul class="project-bullets-list">
               ${project.highlights.map(h => `<li>${h}</li>`).join('')}
             </ul>
+            ${project.tradeoffNote ? `
+              <div style="margin-top: 0.75rem; padding: 0.6rem 0.85rem; background: #F8FAFC; border-left: 3px solid #0F172A; font-size: 0.84rem; color: #334155;">
+                <strong>Architecture &amp; Scope Trade-off:</strong> ${project.tradeoffNote}
+              </div>
+            ` : ''}
           </div>
 
           <div class="project-actions-row">
@@ -222,6 +227,16 @@ document.addEventListener('DOMContentLoaded', () => {
                 ${(project.systemDesignSpecs || project.highlights).map(h => `<li>${h}</li>`).join('')}
               </ul>
             </div>
+
+            ${(project.threatTradeoffs || project.outOfScope) ? `
+              <div>
+                <h4 class="modal-section-h4">
+                  <span>🛡️</span> Security Trade-Offs &amp; Scope Boundaries
+                </h4>
+                ${project.threatTradeoffs ? `<p class="modal-text" style="margin-bottom: 0.5rem;"><strong>Design &amp; Privacy Trade-off:</strong> ${project.threatTradeoffs}</p>` : ''}
+                ${project.outOfScope ? `<p class="modal-text" style="margin-bottom: 0;"><strong>Out of Scope / Next Hardening:</strong> ${project.outOfScope}</p>` : ''}
+              </div>
+            ` : ''}
 
             <!-- Reproducible Git Clone / Live Platform Box -->
             <div class="modal-clone-row">
